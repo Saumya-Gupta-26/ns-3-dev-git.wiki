@@ -1,4 +1,4 @@
-**### Week 1 (March 01 - March 07)**
+### **Week 1 (March 01 - March 07)**
 
 * Read the paper “TCP Startup Performance in Large Bandwidth Networks,” authored by Wang, G. Pan, K. Yamada, M. Sanadidi and M. Gerla. This paper details the Adaptive Start algorithm.
 
