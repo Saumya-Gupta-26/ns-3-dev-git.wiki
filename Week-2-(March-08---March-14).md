@@ -1,0 +1,2 @@
+### **Week 2 (March 08 - March 14)**
+Listed down the numerous formulae involved in determining the ERE (Eligible Rate Estimate). The initial values of each parameter has been noted, as well as when and how to calculate them. All this has been gathered in a document, which has been shared with the instructor.
